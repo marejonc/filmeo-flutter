@@ -1,0 +1,22 @@
+include: package:linteo/analysis_options.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/*.gr.dart"
+    - "**/*.chopper.dart"
+    - "**/*.config.dart"
+    - "**/*.mocks.dart"
+    - "**/*.tailor.dart"
+    - "lib/gen/**"
+    - "lib/l10n/app_localizations*.dart"
+
+formatter:
+  page_width: 120
+  trailing_commas: preserve
+
+linter:
+  rules:
+    # Adjust package to specific project needs
+    # Add any custom rule overrides here if needed

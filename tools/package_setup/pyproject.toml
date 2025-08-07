@@ -1,0 +1,17 @@
+[project]
+name = "package-setup"
+version = "0.1.0"
+description = "Package setup MCP server"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.12",
+    "fastmcp>=2.7.1",
+    "uvicorn>=0.34.3",
+    "python-dotenv>=1.1.0",
+    "requests>=2.32.4",
+    "bs4>=0.0.2",
+]
+
+[tool.uv]
+dev-dependencies = []
